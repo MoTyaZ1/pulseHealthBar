@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginInfo notSyncedInMultiplayer="true">
+  <MainAssemblyInfo AssemblyPath="%ModDir%/bin/Windows/PulseHealthBar.dll" Targets="Client" Platforms="Windows" />
+  <MainAssemblyInfo AssemblyPath="%ModDir%/bin/Linux/PulseHealthBar.dll" Targets="Client" Platforms="Linux" />
+  <MainAssemblyInfo AssemblyPath="%ModDir%/bin/Mac/PulseHealthBar.dll" Targets="Client" Platforms="Mac" />
+</PluginInfo>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="Pulse Health Bar" modversion="0.3.12" corepackage="False" steamworkshopid="3854841002" gameversion="1.15.41.0" AccentColor="{R:255 G:255 B:255 A:255}">
+  <PluginInfo file="%ModDir%/PluginInfo.xml" />
+  <Other file="%ModDir%/Audio/Pulse.ogg" />
+  <Text file="%ModDir%/Localization/English.xml" />
+  <Text file="%ModDir%/Localization/Russian.xml" />
+</contentpackage>

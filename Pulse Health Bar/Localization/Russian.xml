@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Russian" translatedname="Русский" nowhitespace="false">
+  <PulseHUD.Critical>КРИТ.</PulseHUD.Critical>
+  <PulseHUD.Arrest>СТОП</PulseHUD.Arrest>
+  <PulseHUD.Fibrillation>ФЖ</PulseHUD.Fibrillation>
+  <Pulse_x0020_Health_x0020_Bar.PulseSound.DisplayName>Звук пульса</Pulse_x0020_Health_x0020_Bar.PulseSound.DisplayName>
+  <Pulse_x0020_Health_x0020_Bar.PulseSound.Description>Воспроизводить сигнал кардиомонитора при 50% здоровья и ниже, включая критическое состояние.</Pulse_x0020_Health_x0020_Bar.PulseSound.Description>
+</infotexts>

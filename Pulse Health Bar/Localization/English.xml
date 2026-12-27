@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" translatedname="English" nowhitespace="false">
+  <PulseHUD.Critical>CRIT</PulseHUD.Critical>
+  <PulseHUD.Arrest>ARREST</PulseHUD.Arrest>
+  <PulseHUD.Fibrillation>VF</PulseHUD.Fibrillation>
+  <Pulse_x0020_Health_x0020_Bar.PulseSound.DisplayName>Pulse sound</Pulse_x0020_Health_x0020_Bar.PulseSound.DisplayName>
+  <Pulse_x0020_Health_x0020_Bar.PulseSound.Description>Play the heart monitor beep at 50% health or below, including while unconscious.</Pulse_x0020_Health_x0020_Bar.PulseSound.Description>
+</infotexts>
